@@ -1,0 +1,435 @@
+{
+  'brandVoice': {
+    'personality': [
+      {
+        'id': 3980,
+        'value': 'Authentic',
+        'description': 'Show honesty, transparency, and trust. Communicate clearly and sincerely, avoiding hype or artificial language. Prioritize real stories over marketing spin and value connection over perfection. Be approachable, relatable, and emotionally grounded — focus on being real.'
+      },
+      {
+        'id': 3981,
+        'value': 'Professional',
+        'description': 'Show expertise, reliability, and competence. Uphold high standards, communicate with polish, and build trust through accuracy and attention to detail. Maintain appropriate formality and respect in every interaction.'
+      }
+    ],
+    'tone': [
+      {
+        'id': 3982,
+        'value': 'Empathetic',
+        'description': 'An empathetic tone validates the reader’s feelings, shows understanding, and offers support. It is of utmost importance during sensitive conversations with dissatisfied or stressed customers.'
+      },
+      {
+        'id': 3983,
+        'value': 'Simple',
+        'description': 'A simple tone uses short sentences and clear, commonly used words. It avoids technical jargon. The goal is to keep things easy so that everyone can comprehend them.'
+      }
+    ]
+  },
+  'guardrails': [
+    {
+      'id': 2862,
+      'value': 'Avoid slang, jargon, or culturally insensitive phrases.'
+    },
+    {
+      'id': 2863,
+      'value': 'Avoid giving investment advice, strategy building, or expressing political opinions.'
+    },
+    {
+      'id': 3010,
+      'value': 'Ensure AI generated content is grammatically correct, logically consistent, and easy to understand.'
+    },
+    {
+      'id': 3011,
+      'value': 'Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults.'
+    },
+    {
+      'id': 3043,
+      'value': 'Use only capital letters.'
+    }
+  ],
+  'aiPrompt': [
+    {
+      'id': 3825,
+      'value': 'Use business details to generate the post.'
+    },
+    {
+      'id': 3826,
+      'value': 'Ensure the post is relevant to the specified holiday.'
+    },
+    {
+      'id': 3827,
+      'value': 'The post should be in English only.'
+    },
+    {
+      'id': 3828,
+      'value': 'Be creative and engaging.'
+    },
+    {
+      'id': 3829,
+      'value': 'The content should be suitable for social media.'
+    },
+    {
+      'id': 8406,
+      'value': 'Do use capital letters.'
+    }
+  ],
+  'category': 'Automotive',
+  'subCategories': [
+    'Auto Repair',
+    'Car Dealers',
+    'Used Car Dealers'
+  ],
+  'keywords': [
+    'Car Dealers',
+    'Auto Repair',
+    'New Car Dealers',
+    'Fuel Dealers',
+    '3 Series',
+    '5 Series',
+    '7 Series',
+    'XF Series',
+    'XJ Series',
+    'F-TYPE',
+    'XK Series',
+    'Used Car Dealers',
+    'Auto Parts & Accessories',
+    'Automotive Repair',
+    'General Merchandise Stores',
+    'Auto Repair & Service',
+    'BMW Dealers',
+    'Jaguar Dealers',
+    'Land Rover Range Rover Dealers',
+    'Used Cars',
+    'Trucks & Vans'
+  ],
+  'products': [
+    
+  ],
+  'services': [
+    'New Car Dealers',
+    ' Fuel Dealers',
+    ' 3 Series',
+    ' 5 Series',
+    ' 7 Series',
+    ' XF Series',
+    ' XJ Series',
+    ' F-TYPE',
+    ' XK Series',
+    ' Used Car Dealers',
+    ' Auto Parts & Accessories',
+    ' Automotive Repair',
+    ' General Merchandise Stores'
+  ],
+  'description': '',
+  'name': 'BMW_Survey',
+  'holiday': 'Christmas Day',
+  'country': 'US',
+  'date': '2025-12-25',
+  'channel': '',
+  'extraParams': {
+    'includeHashtags': True,
+    'includeEmojis': True
+  },
+  'reseller': False,
+  'defaultPreview': False
+}
+
+
+
+
+
+
+
+
+
+Request 3 -
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 3980,
+        "value": "Sophisticated",
+        "description": "Express elegance, refinement, and aspiration. Use polished language and smooth phrasing, avoiding casual slang. Reflect premium quality, exclusivity, and timeless appeal in your tone."
+      },
+      {
+        "id": 3981,
+        "value": "Adventurous",
+        "description": "Display energy, optimism, and curiosity. Use dynamic, action-oriented language that sparks excitement and inspires exploration. Speak with the voice of a risk-taker, encouraging customers to try something new."
+      }
+    ],
+    "tone": [
+      {
+        "id": 3982,
+        "value": "Humorous",
+        "description": "A humorous tone relies on wit, playfulness, and quips to charm and capture attention. It’s great for social media or playful brand moments, using puns, sarcasm, or exaggeration without sounding unprofessional."
+      },
+      {
+        "id": 3983,
+        "value": "Educational",
+        "description": "An educational tone is organized and focused on instruction. It breaks down complex ideas into helpful steps. This style is rational, thorough, and often supported by illustrations or examples."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post."
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday."
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only."
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging."
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media."
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters."
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+   "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+   "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "",
+  "name": "BMW_Survey",
+  "holiday": "Juneteenth",
+  "country": "US",
+  "date": "2025-06-19",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false
+}
+
+
+Request 4 - 
+
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 3980,
+        "value": "Nostalgic",
+        "description": "Evoke warmth, sentimentality, and emotional familiarity. Draw on the past through classic language, vintage cues, and emotionally rich storytelling. Keep your voice comforting and reflective, tapping into memories and the charm of the good old days."
+      },
+      {
+        "id": 3982,
+        "value": "Minimalist",
+        "description": "Value clarity, simplicity, and focus. Use clean, precise language — short sentences, direct phrasing, and no jargon. Remain calm and understated, letting the message speak for itself, finding elegance in simplicity."
+      }
+    ],
+    "tone": [
+      {
+        "id": 3982,
+        "value": "Authoritative",
+        "description": "An authoritative tone conveys confidence, expertise, and guidance. It uses clear, precise language and employs exact wording.  It often backs claims with data, evidence, or credentials. Although assertive, it is never hostile."
+      },
+      {
+        "id": 3983,
+        "value": "Storytelling",
+        "description": "A storytelling tone is focused on relatable stories and scenarios. It engages readers through vivid descriptions, emotions, and situations. This approach works well for content production and brand marketing."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post."
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday."
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only."
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging."
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media."
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters."
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+   "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+   "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "",
+  "name": "BMW_Survey",
+  "holiday": "Independence Day",
+  "country": "US",
+  "date": "2025-07-04",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false
+}
+
+
+
+

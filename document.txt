@@ -1,0 +1,3 @@
+So! These days you are learning Python File Operation Topic.
+Next topic is Exception Handling...
+Mainly I want to understand OOPs in Python which will be covered after Exception Handling. That's Awesome!!

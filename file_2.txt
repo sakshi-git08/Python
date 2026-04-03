@@ -1,0 +1,1 @@
+If you need more advanced seeking, such as moving a specific number of bytes before the end of the file, you must open the file in binary mode (e.g., rb+). 

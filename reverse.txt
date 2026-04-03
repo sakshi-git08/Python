@@ -1,0 +1,3 @@
+The .replace() method is the simplest and most common way to substitute a substring. It returns a new string, as the original string remains unchanged (strings are immutable in Python).
+ Line 2
+Line 3

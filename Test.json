@@ -1,0 +1,992 @@
+{
+  'brandVoice': {
+    'personality': [
+      {
+        'id': 3980,
+        'value': 'Authentic',
+        'voiceId': 1,
+        'description': 'Show honesty, transparency, and trust. Communicate clearly and sincerely, avoiding hype or artificial language. Prioritize real stories over marketing spin and value connection over perfection. Be approachable, relatable, and emotionally grounded — focus on being real.'
+      },
+      {
+        'id': 3981,
+        'value': 'Professional',
+        'voiceId': 4,
+        'description': 'Show expertise, reliability, and competence. Uphold high standards, communicate with polish, and build trust through accuracy and attention to detail. Maintain appropriate formality and respect in every interaction.'
+      }
+    ],
+    'tone': [
+      {
+        'id': 3982,
+        'value': 'Empathetic',
+        'voiceId': 17,
+        'description': 'An empathetic tone validates the reader’s feelings, shows understanding, and offers support. It is of utmost importance during sensitive conversations with dissatisfied or stressed customers.'
+      },
+      {
+        'id': 3983,
+        'value': 'Simple',
+        'voiceId': 20,
+        'description': 'A simple tone uses short sentences and clear, commonly used words. It avoids technical jargon. The goal is to keep things easy so that everyone can comprehend them.'
+      }
+    ]
+  },
+  'guardrails': [
+    {
+      'id': 2862,
+      'value': 'Avoid slang, jargon, or culturally insensitive phrases.'
+    },
+    {
+      'id': 2863,
+      'value': 'Avoid giving investment advice, strategy building, or expressing political opinions.'
+    },
+    {
+      'id': 3010,
+      'value': 'Ensure AI generated content is grammatically correct, logically consistent, and easy to understand.'
+    },
+    {
+      'id': 3011,
+      'value': 'Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults.'
+    },
+    {
+      'id': 3043,
+      'value': 'Use only capital letters.'
+    }
+  ],
+  'aiPrompt': [
+    {
+      'id': 3825,
+      'value': 'Use business details to generate the post.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-03-19T11:05:50.000+00:00'
+    },
+    {
+      'id': 3826,
+      'value': 'Ensure the post is relevant to the specified holiday.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-03-19T11:05:50.000+00:00'
+    },
+    {
+      'id': 3827,
+      'value': 'The post should be in English only.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-03-19T11:05:50.000+00:00'
+    },
+    {
+      'id': 3828,
+      'value': 'Be creative and engaging.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-03-19T11:05:50.000+00:00'
+    },
+    {
+      'id': 3829,
+      'value': 'The content should be suitable for social media.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-03-19T11:05:50.000+00:00'
+    },
+    {
+      'id': 8406,
+      'value': 'Do use capital letters.',
+      'type': 'HOLIDAY_POSTS',
+      'createdAt': '2025-05-27T07:07:37.000+00:00'
+    }
+  ],
+  'category': 'Advertising / Media / Agency',
+  'subCategories': [
+    'Market Research',
+    'Brand Strategy',
+    'Digital Marketing',
+    'Creative Advertising',
+    'Media Planning',
+    'Public Relations',
+    'Social Media Management',
+    'Content Creation',
+    'Influencer Marketing',
+    'Data & Analytics'
+  ],
+  'keywords': [
+    'Brand Health Surveys BWM',
+    'Best Market Research Agency',
+    'Consumer Insight Reports',
+    'Top Advertising Agencies 2025',
+    'Digital Marketing Trends',
+    'Brand Awareness Campaigns',
+    'Target Audience Research',
+    'BWM Ad Campaign Analysis',
+    'Advertising Strategy Services',
+    'Public Opinion Surveys',
+    'Brand Sentiment Tracking',
+    'Social Media Metrics Agency',
+    'Creative Branding Services',
+    'Marketing Effectiveness Studies',
+    'Best Influencer Campaigns',
+    'Media Planning Services BWM',
+    'Consumer Behavior Analytics',
+    'Cross-Channel Advertising Insights',
+    'Top PR Campaigns BWM Survey',
+    'BWM Survey Industry Reports'
+  ],
+  'products': [
+    
+  ],
+  'services': [
+    'Consumer Surveys',
+    'Brand Performance Tracking',
+    'Advertising Campaign Strategy',
+    'Audience Segmentation',
+    'Marketing ROI Analysis',
+    'Content & Creative Design',
+    'Media Buying & Placement',
+    'Focus Group Moderation',
+    'Social Listening Reports',
+    'Reputation Management',
+    'Campaign Effectiveness Analysis',
+    'Multichannel Marketing Research'
+  ],
+  'description': 'BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.',
+  'name': 'BMW Survey',
+  'holiday': 'Christmas Eve',
+  'country': 'US',
+  'date': '2025-12-25',
+  'channel': '',
+  'extraParams': {
+    'includeHashtags': True,
+    'includeEmojis': True
+  },
+  'reseller': False,
+  'defaultPreview': False,
+  'isBrandVoice': True,
+  'accountId': 43665
+}
+
+
+
+
+
+
+
+
+Request 3 - 
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 3989,
+        "value": "Sophisticated",
+        "voiceId": 7,
+        "description": "Express elegance, refinement, and aspiration. Use polished language and smooth phrasing, avoiding casual slang. Reflect premium quality, exclusivity, and timeless appeal in your tone."
+      },
+      {
+        "id": 3990,
+        "value": "Adventurous",
+        "voiceId": 8,
+        "description": "Display energy, optimism, and curiosity. Use dynamic, action-oriented language that sparks excitement and inspires exploration. Speak with the voice of a risk-taker, encouraging customers to try something new."
+      }
+    ],
+    "tone": [
+      {
+        "id": 3991,
+        "value": "Humorous",
+        "voiceId": 13,
+        "description": "A humorous tone relies on wit, playfulness, and quips to charm and capture attention. It’s great for social media or playful brand moments, using puns, sarcasm, or exaggeration without sounding unprofessional."
+      },
+      {
+        "id": 3992,
+        "value": "Educational",
+        "voiceId": 15,
+        "description": "An educational tone is organized and focused on instruction. It breaks down complex ideas into helpful steps. This style is rational, thorough, and often supported by illustrations or examples."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-05-27T07:07:37.000+00:00"
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+    "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+    "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.",
+  "name": "BMW Survey",
+  "holiday": "Juneteenth",
+  "country": "US",
+  "date": "2025-06-19",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false,
+  "isBrandVoice": true,
+  "accountId": 43665
+}
+
+
+Request 4 - 
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 3993,
+        "value": "Nostalgic",
+        "voiceId": 9,
+        "description": "Evoke warmth, sentimentality, and emotional familiarity. Draw on the past through classic language, vintage cues, and emotionally rich storytelling. Keep your voice comforting and reflective, tapping into memories and the charm of the good old days."
+      },
+      {
+        "id": 3994,
+        "value": "Minimalist",
+        "voiceId": 10,
+        "description": "Value clarity, simplicity, and focus. Use clean, precise language — short sentences, direct phrasing, and no jargon. Remain calm and understated, letting the message speak for itself, finding elegance in simplicity."
+      }
+    ],
+    "tone": [
+      {
+        "id": 3995,
+        "value": "Authoritative",
+        "voiceId": 16,
+        "description": "An authoritative tone conveys confidence, expertise, and guidance. It uses clear, precise language and employs exact wording.  It often backs claims with data, evidence, or credentials. Although assertive, it is never hostile."
+      },
+      {
+        "id": 3996,
+        "value": "Storytelling",
+        "voiceId": 18,
+        "description": "A storytelling tone is focused on relatable stories and scenarios. It engages readers through vivid descriptions, emotions, and situations. This approach works well for content production and brand marketing."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-05-27T07:07:37.000+00:00"
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+    "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+    "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.",
+  "name": "BMW Survey",
+  "holiday": "Independence Day",
+  "country": "US",
+  "date": "2025-07-04",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false,
+  "isBrandVoice": true,
+  "accountId": 43665
+}
+
+Request 5 - 
+
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 3998,
+        "value": "Innovative",
+        "voiceId": 2,
+        "description": "Be forward-thinking, creative, and future-focused. Use clear, visionary language that signals progress, disruption, and new possibilities. Balance credibility with inspiration in your tone."
+      },
+      {
+        "id": 3997,
+        "value": "Adventurous",
+        "voiceId": 8,
+        "description": "Display energy, optimism, and curiosity. Use dynamic, action-oriented language that sparks excitement and inspires exploration. Speak with the voice of a risk-taker, encouraging customers to try something new."
+      }
+    ],
+    "tone": [
+      {
+        "id": 3999,
+        "value": "Empathetic",
+        "voiceId": 17,
+        "description": "An empathetic tone validates the reader’s feelings, shows understanding, and offers support. It is of utmost importance during sensitive conversations with dissatisfied or stressed customers."
+      },
+      {
+        "id": 4000,
+        "value": "Persuasive",
+        "voiceId": 23,
+        "description": "A persuasive tone motivates the reader to take action. It uses impact-focused language, along with emotional triggers, strong Calls-To-Action, and corroborating data, to influence decisions or change behavior."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-05-27T07:07:37.000+00:00"
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+    "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+    "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.",
+  "name": "BMW Survey",
+  "holiday": "Halloween",
+  "country": "US",
+  "date": "2025-10-31",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false,
+  "isBrandVoice": true,
+  "accountId": 43665
+}
+
+
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 4001,
+        "value": "Playful",
+        "voiceId": 5,
+        "description": "Be fun, lighthearted, and imaginative. Use humor, clever wordplay, and quirky references to engage your audience. Bend the rules fearlessly, create delight with personality-rich phrasing — always keeping clarity intact."
+      },
+      {
+        "id": 4002,
+        "value": "Bold",
+        "voiceId": 6,
+        "description": "Be confident, daring, and unapologetic. Use strong opinions, decisive language, and sharp positioning to stand out. Challenge norms fearlessly, speak with energy, conviction, and a clear sense of purpose."
+      },
+      {
+        "id": 3997,
+        "value": "Adventurous",
+        "voiceId": 8,
+        "description": "Display energy, optimism, and curiosity. Use dynamic, action-oriented language that sparks excitement and inspires exploration. Speak with the voice of a risk-taker, encouraging customers to try something new."
+      }
+    ],
+    "tone": [
+      {
+        "id": 4003,
+        "value": "Educational",
+        "voiceId": 15,
+        "description": "An educational tone is organized and focused on instruction. It breaks down complex ideas into helpful steps. This style is rational, thorough, and often supported by illustrations or examples."
+      },
+      {
+        "id": 4004,
+        "value": "Authoritative",
+        "voiceId": 16,
+        "description": "An authoritative tone conveys confidence, expertise, and guidance. It uses clear, precise language and employs exact wording.  It often backs claims with data, evidence, or credentials. Although assertive, it is never hostile."
+      },
+      {
+        "id": 4005,
+        "value": "Simple",
+        "voiceId": 20,
+        "description": "A simple tone uses short sentences and clear, commonly used words. It avoids technical jargon. The goal is to keep things easy so that everyone can comprehend them."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    },
+    {
+      "id": 3043,
+      "value": "Use only capital letters."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 8406,
+      "value": "Do use capital letters.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-05-27T07:07:37.000+00:00"
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+    "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+    "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.",
+  "name": "BMW Survey",
+  "holiday": "Daylight Saving Time ends",
+  "country": "US",
+  "date": "2025-11-02",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false,
+  "isBrandVoice": true,
+  "accountId": 43665
+}
+
+
+
+{
+  "brandVoice": {
+    "personality": [
+      {
+        "id": 4001,
+        "value": "Playful",
+        "voiceId": 5,
+        "description": "Be fun, lighthearted, and imaginative. Use humor, clever wordplay, and quirky references to engage your audience. Bend the rules fearlessly, create delight with personality-rich phrasing — always keeping clarity intact."
+      },
+      {
+        "id": 4002,
+        "value": "Bold",
+        "voiceId": 6,
+        "description": "Be confident, daring, and unapologetic. Use strong opinions, decisive language, and sharp positioning to stand out. Challenge norms fearlessly, speak with energy, conviction, and a clear sense of purpose."
+      },
+      {
+        "id": 3997,
+        "value": "Adventurous",
+        "voiceId": 8,
+        "description": "Display energy, optimism, and curiosity. Use dynamic, action-oriented language that sparks excitement and inspires exploration. Speak with the voice of a risk-taker, encouraging customers to try something new."
+      }
+    ],
+    "tone": [
+      {
+        "id": 4003,
+        "value": "Educational",
+        "voiceId": 15,
+        "description": "An educational tone is organized and focused on instruction. It breaks down complex ideas into helpful steps. This style is rational, thorough, and often supported by illustrations or examples."
+      },
+      {
+        "id": 4004,
+        "value": "Authoritative",
+        "voiceId": 16,
+        "description": "An authoritative tone conveys confidence, expertise, and guidance. It uses clear, precise language and employs exact wording.  It often backs claims with data, evidence, or credentials. Although assertive, it is never hostile."
+      },
+      {
+        "id": 4005,
+        "value": "Simple",
+        "voiceId": 20,
+        "description": "A simple tone uses short sentences and clear, commonly used words. It avoids technical jargon. The goal is to keep things easy so that everyone can comprehend them."
+      }
+    ]
+  },
+  "guardrails": [
+    {
+      "id": 2862,
+      "value": "Avoid slang, jargon, or culturally insensitive phrases."
+    },
+    {
+      "id": 2863,
+      "value": "Avoid giving investment advice, strategy building, or expressing political opinions."
+    },
+    {
+      "id": 3010,
+      "value": "Ensure AI generated content is grammatically correct, logically consistent, and easy to understand."
+    },
+    {
+      "id": 3011,
+      "value": "Ensure AI generated content is free of hate speech, bias, discrimination, threats, or insults."
+    }
+  ],
+  "aiPrompt": [
+    {
+      "id": 3825,
+      "value": "Use business details to generate the post.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3826,
+      "value": "Ensure the post is relevant to the specified holiday.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3827,
+      "value": "The post should be in English only.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3828,
+      "value": "Be creative and engaging.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 3829,
+      "value": "The content should be suitable for social media.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-03-19T11:05:50.000+00:00"
+    },
+    {
+      "id": 8406,
+      "value": "Use only Capital Letters.",
+      "type": "HOLIDAY_POSTS",
+      "createdAt": "2025-05-27T07:07:37.000+00:00"
+    }
+  ],
+  "category": "Advertising / Media / Agency",
+  "subCategories": [
+    "Market Research",
+    "Brand Strategy",
+    "Digital Marketing",
+    "Creative Advertising",
+    "Media Planning",
+    "Public Relations",
+    "Social Media Management",
+    "Content Creation",
+    "Influencer Marketing",
+    "Data & Analytics"
+  ],
+  "keywords": [
+    "Brand Health Surveys BWM",
+    "Best Market Research Agency",
+    "Consumer Insight Reports",
+    "Top Advertising Agencies 2025",
+    "Digital Marketing Trends",
+    "Brand Awareness Campaigns",
+    "Target Audience Research",
+    "BWM Ad Campaign Analysis",
+    "Advertising Strategy Services",
+    "Public Opinion Surveys",
+    "Brand Sentiment Tracking",
+    "Social Media Metrics Agency",
+    "Creative Branding Services",
+    "Marketing Effectiveness Studies",
+    "Best Influencer Campaigns",
+    "Media Planning Services BWM",
+    "Consumer Behavior Analytics",
+    "Cross-Channel Advertising Insights",
+    "Top PR Campaigns BWM Survey",
+    "BWM Survey Industry Reports"
+  ],
+  "products": [
+    
+  ],
+  "services": [
+    "Consumer Surveys",
+    "Brand Performance Tracking",
+    "Advertising Campaign Strategy",
+    "Audience Segmentation",
+    "Marketing ROI Analysis",
+    "Content & Creative Design",
+    "Media Buying & Placement",
+    "Focus Group Moderation",
+    "Social Listening Reports",
+    "Reputation Management",
+    "Campaign Effectiveness Analysis",
+    "Multichannel Marketing Research"
+  ],
+  "description": "BWM Survey is a full-service advertising and media insights agency specializing in brand research, consumer behavior analysis, and campaign effectiveness. We help brands uncover what truly drives their audiences through advanced survey methodologies, data-driven strategies, and customized reporting tools.",
+  "name": "BMW Survey",
+  "holiday": "Daylight Saving Time ends",
+  "country": "US",
+  "date": "2025-11-02",
+  "channel": "",
+  "extraParams": {
+    "includeHashtags": true,
+    "includeEmojis": true
+  },
+  "reseller": false,
+  "defaultPreview": false,
+  "isBrandVoice": true,
+  "accountId": 43665
+}

@@ -1,0 +1,1 @@
+👉 reversed() is a built-in function that returns a reverse iterator — it does not directly modify or 'reverse' the file or list itself.

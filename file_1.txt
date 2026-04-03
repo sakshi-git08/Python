@@ -1,0 +1,1 @@
+Open the file: Open the file in a mode that allows seeking, such as read/write (r+) or binary modes (rb+, wb+). Opening a file in append mode (a or a+) automatically places the cursor at the end, making seek() unnecessary for writing in that specific mode.

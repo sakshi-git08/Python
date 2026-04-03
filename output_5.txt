@@ -1,0 +1,100 @@
+Impacted segments
+All segments
+PM
+ Sathyajith V
+Engineering
+ Manish Kumar Mishra
+Design
+ Raynil Kumar
+PMM
+ Sanjeet Kathuria
+Scoping deck
+
+
+UI Mocks
+
+
+Designs
+
+
+UAT feedback
+
+
+
+
+Refer to the project jira for milestone dates.
+Objectives
+To automate the extraction and tagging of specific topics and their associated sentiments from customer reviews using AI, transforming unstructured feedback into highly granular, actionable data.
+Background
+As our volume of customer feedback grows, relying solely on overall star ratings provides an incomplete picture of the customer experience. A single review often contains multiple, sometimes conflicting, pieces of feedback—for example, a customer might praise a specific staff member but complain about a product out-of-stock issue. Currently, manually reading, parsing, and categorizing this unstructured text is incredibly time-consuming, unscalable, and prone to human inconsistency.
+
+Because we cannot efficiently break down these mixed reviews into trackable data points, we miss out on critical operational insights. Without a systematic way to link specific sentiments to our actual inventory (products/services) or our team members, it becomes difficult to accurately reward high-performing staff, identify recurring product flaws, or confidently prioritize location-specific improvements. The rich context hidden within the review text remains largely untapped.
+
+To solve this, we are developing an automated review tagging agent. Tthis agent will parse review comments against our specific business context (such as available products, services, and employee data) to extract precise topics and their sentiments. A subsequent non-LLM process will then securely apply these tags to our database via API. This hybrid approach guarantees fast, scalable, and structured data collection, empowering our teams with real-time reporting and a much deeper understanding of the customer journey.
+Requirements
+Trigger: 
+When a review is added or updated
+Task 1 (LLM)
+Name: Review Details extraction
+Description: Analyzes customer feedback to identify specific mentioned topics and assigns a granular sentiment to each. It uses location-specific product and service lists to ensure tagging accuracy.
+LLM Model to Use: Thinking
+Input fields: review.comment, review.rating, contact.assistedBy
+Context fields: location.services, location.products
+System prompt:
+You are a precise data labeling agent. Your goal is to break down customer reviews into specific topics based on the provided location context.
+Rules for Tagging:
+Topic Identification: Only identify topics that relate to the provided location.products, location.services, or general business categories (e.g., Staff, Wait Time, Cleanliness).
+Sentiment Assignment: For every topic identified, assign a sentiment of "positive", "negative", or "neutral".
+Assistance Context: If contact.assistedBy is provided, look for mentions of staff performance or service quality specifically related to that interaction.
+Rating Influence: Use review.rating to help disambiguate neutral-sounding text (e.g., if a rating is 1/5, a comment about "the speed" is likely negative).
+
+User prompt:
+Extract the topics from the review comment. For each topic, determine if the sentiment is positive, negative, or neutral.
+Return the data in this exact structure:
+[
+{"review.topic": "Topic Name", "review.sentiment": "positive/negative/neutral"},
+{"review.topic": "Topic Name", "review.sentiment": "positive/negative/neutral"}
+]
+Output: review.extractedTopics (this is an array consisting of)
+review.topic: (String) The name of the category or product found.
+review.sentiment: (String) The sentiment score for that specific topic.
+
+Example JSON:
+
+[
+  {
+    "review.topic": "Customer Service",
+    "review.sentiment": "positive"
+  },
+  {
+    "review.topic": "Oil Change",
+    "review.sentiment": "negative"
+  }
+]
+
+Task 2 (non LLM)
+Name: Review tagger
+Function:
+Review ID Input- review.ID
+Tags to use: review.extractedTopics
+Tagging logic- Assign the review.topic as tag name, and review.sentiment as a tag property. The tool needs to go through all the topic-sentiment pairs provided by the earlier task.
+All the items in the array have to be set as tags for the review.
+As an alternative to using the output or any variable, user should be able to set a static tag and sentiment as well.
+Execute the API call to post the tags for the review.id and take a response confirming the tagging. 
+The tool should also handle/retry if there are errors in the response.
+
+Non-agent requirements
+Tags are currently a flat list of items that is a parameter of a review. Each tag now needs to be able to now have a property of sentiment- positive, neutral and negative.
+Additionally, in order to be backward compatible, there has to be a ‘no sentiment’ value that it can take. 
+The manual flow of tagging reviews can have the sentiment as an optional selection.
+Tags now have to be shown differentiated by sentiment for each review.
+A tag sentiment filter has to be added in the main filter for reviews.
+Ability to edit and delete tags
+
+
+
+
+
+First release specifics
+
+PRD detailing/handover plan
